@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="DeepSeek-V4-Flash Blackwell Inference Study"></p>
+
 [![← dsv4-flash-bench hub](https://img.shields.io/badge/%E2%86%90-dsv4--flash--bench__hub-blueviolet?style=for-the-badge)](https://github.com/jcartu/dsv4-flash-bench)
 
 > Part of the [`dsv4-flash-bench`](https://github.com/jcartu/dsv4-flash-bench) ongoing benchmark series.
